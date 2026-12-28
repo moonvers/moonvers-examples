@@ -1,7 +1,16 @@
 # Event page with RSVPs and a managed database
 
-An event page for the Riverbend Summer Picnic where guests RSVP. Their RSVPs are saved in a moonvers managed PostgreSQL database. This is the app from the quick start on the [moonvers GitHub page](https://github.com/moonvers), followed from the first prompt to the live result. Riverbend and its picnic are made up; change `event.js` to make it your own event.
+Use this fictional picnic to check whether changing an event time preserves existing RSVPs. Use sample data only. No customer information or testimonials are used.
 
+## Try this project from one chat
+
+1. Open this repository in an AI coding tool that can read local files and connect to remote MCP servers. Add `https://mcp.moonvers.com` in the tool’s connector settings. Sign in to Moonvers in the browser, review access and return to the same chat. You need an account and an available project slot. Never paste keys into chat.
+2. Ask “Deploy only the event-rsvp folder as a new Moonvers project with the database declared in moonvers.json. Send me the HTTPS link.” Open it, check that the picnic starts at noon and RSVP for one guest with a vegan meal. Use `sample@example.com`.
+3. Ask “In event.js change the hours to 13:00 to 17:00. Update this same Moonvers project, keeping the database. Return the original URL.” Refresh that URL. Verify the new hours and, if you have owner access, confirm one guest and one vegan meal.
+
+**Local test result · 2026-12-28.** We ran [the sample at 25752541](https://github.com/moonvers/moonvers-examples/tree/25752541/event-rsvp) with a temporary PGlite database and a loopback-only server. We replaced the hosted database connection for this test, ran both migrations and submitted one fictional RSVP. The form returned HTTP 200. After restarting the app at the same local address, the page showed 13:00–17:00 instead of 12:00–16:00. A database query still returned one guest and one vegan meal. This test did not exercise cloud deployment.
+
+Prefer to build the app yourself? The following prompts explain how the example was designed.
 
 ## 1. The first prompt
 
@@ -64,7 +73,7 @@ The change to the database is its own migration in `migrate.js`, after the first
 
 ### With your AI agent
 
-With the moonvers connector connected (see the [repository README](../README.md#before-you-start)), open this repository in your agent and paste:
+After connecting as described above, open this repository in your agent and paste:
 
 ```text
 Deploy the event-rsvp folder to moonvers with the managed PostgreSQL database its moonvers.json asks for, and give me the live link.
@@ -72,9 +81,13 @@ Deploy the event-rsvp folder to moonvers with the managed PostgreSQL database it
 
 On each deploy moonvers runs the `migrate` command inside the built app before the new version goes live. If it fails, the deploy stops and a version that was already live stays live. If moonvers cannot create the database, the deploy result says so; the app then stops at start and names the missing settings, and it never runs without its database.
 
-### By hand
+<details>
+<summary>Alternative: upload a ZIP by hand</summary>
+
 
 ZIP the `event-rsvp` folder (leave out `node_modules`) and upload it as a new project with the **+ New mission** button in moonvers. See [Getting Started](https://moonvers.com/help/getting-started?utm_source=github&utm_medium=moonvers-examples&utm_campaign=gh-launch).
+
+</details>
 
 ### The owner key
 
