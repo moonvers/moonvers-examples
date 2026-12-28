@@ -22,7 +22,7 @@ function createPool() {
   if (missing.length > 0) {
     const error = new Error(
       `Missing database settings: ${missing.join(", ")}. ` +
-        "On moonvers these are set for you when moonbase.json declares a database. " +
+        "On moonvers these are set for you when moonvers.json declares a database. " +
         "To run locally, see the README (\"Run it locally\").",
     );
     error.code = "DATABASE_SETTINGS_MISSING";

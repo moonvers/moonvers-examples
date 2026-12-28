@@ -1,4 +1,4 @@
-// The migration command named in moonbase.json. moonvers runs it once per
+// The migration command named in moonvers.json. moonvers runs it once per
 // deploy, inside the built app, before the new version goes live.
 //
 // Each change to the database is one entry in MIGRATIONS, applied in order and

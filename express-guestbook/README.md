@@ -5,7 +5,7 @@ A Node/Express app where visitors leave a name and a message. Entries are saved 
 
 ```text
 express-guestbook/
-  moonbase.json      asks moonvers for a database and names the migration command
+  moonvers.json      asks moonvers for a database and names the migration command
   migrate.js         creates the table (safe to run again)
   db.js              the connection pool, with the TLS settings moonvers requires
   server.js          the Express app: the page, the API and /readyz
@@ -15,7 +15,7 @@ express-guestbook/
 
 ## The database
 
-A managed PostgreSQL database is optional on moonvers and included on every plan, Free included: up to one per project, inside the plan's storage. This example asks for one with `moonbase.json`:
+A managed PostgreSQL database is optional on moonvers and included on every plan, Free included: up to one per project, inside the plan's storage. This example asks for one with `moonvers.json`:
 
 ```json
 {
@@ -69,7 +69,7 @@ Three rules from the same guide:
 With the moonvers connector connected (see the [repository README](../README.md#before-you-start)), open this repository in your agent and paste:
 
 ```text
-Deploy the express-guestbook folder to moonvers with the managed PostgreSQL database its moonbase.json asks for, and give me the live link.
+Deploy the express-guestbook folder to moonvers with the managed PostgreSQL database its moonvers.json asks for, and give me the live link.
 ```
 
 If moonvers cannot create the database, the deploy result says so. The guestbook then stops at start and names the missing settings; it never runs without its database.

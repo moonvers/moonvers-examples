@@ -1,5 +1,5 @@
 {
-  "name": "moonbase-example-event-rsvp",
+  "name": "moonvers-example-event-rsvp",
   "version": "1.0.0",
   "private": true,
   "description": "An Express event page with RSVPs, saved in a moonvers managed PostgreSQL database.",

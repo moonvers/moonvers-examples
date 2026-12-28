@@ -19,7 +19,7 @@ Build me an event page for the Riverbend Summer Picnic where guests can RSVP, wi
 
 ```text
 event-rsvp/
-  moonbase.json      asks moonvers for a database and names the migration command
+  moonvers.json      asks moonvers for a database and names the migration command
   migrate.js         the database changes, one per step, each applied once
   db.js              the connection pool, with the TLS settings moonvers requires
   event.js           the event details, the largest party and the menu
@@ -67,7 +67,7 @@ The change to the database is its own migration in `migrate.js`, after the first
 With the moonvers connector connected (see the [repository README](../README.md#before-you-start)), open this repository in your agent and paste:
 
 ```text
-Deploy the event-rsvp folder to moonvers with the managed PostgreSQL database its moonbase.json asks for, and give me the live link.
+Deploy the event-rsvp folder to moonvers with the managed PostgreSQL database its moonvers.json asks for, and give me the live link.
 ```
 
 On each deploy moonvers runs the `migrate` command inside the built app before the new version goes live. If it fails, the deploy stops and a version that was already live stays live. If moonvers cannot create the database, the deploy result says so; the app then stops at start and names the missing settings, and it never runs without its database.
@@ -90,7 +90,7 @@ To open the owner view, go to `/owner` on your live address and enter the key. T
 
 ## The database
 
-A managed PostgreSQL database is optional on moonvers and included on every plan, Free included: up to one per project, inside the plan's storage. This example asks for one with `moonbase.json`:
+A managed PostgreSQL database is optional on moonvers and included on every plan, Free included: up to one per project, inside the plan's storage. This example asks for one with `moonvers.json`:
 
 ```json
 {

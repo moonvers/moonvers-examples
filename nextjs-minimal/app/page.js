@@ -5,7 +5,7 @@ import NoteForm from "./note-form";
 
 export const dynamic = "force-dynamic";
 
-const MOONBASE_URL = "https://moonvers.com/?utm_source=github&utm_medium=moonbase-examples&utm_campaign=gh-launch";
+const MOONVERS_URL = "https://moonvers.com/?utm_source=github&utm_medium=moonvers-examples&utm_campaign=gh-launch";
 const PAGE_SIZE = 20;
 
 async function loadNotes() {
@@ -21,7 +21,7 @@ async function loadNotes() {
       notes: [],
       error:
         err.code === "DATABASE_SETTINGS_MISSING"
-          ? "This app has no database settings. On moonvers they are set for you when moonbase.json declares a database."
+          ? "This app has no database settings. On moonvers they are set for you when moonvers.json declares a database."
           : "The notes are not available right now.",
     };
   }
@@ -47,7 +47,7 @@ export default async function Home() {
         ))}
       </ul>
       <p>
-        An example app hosted on <a href={MOONBASE_URL}>moonvers</a>.
+        An example app hosted on <a href={MOONVERS_URL}>moonvers</a>.
       </p>
     </main>
   );

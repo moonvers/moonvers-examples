@@ -1,5 +1,5 @@
 {
-  "name": "moonbase-example-express-guestbook",
+  "name": "moonvers-example-express-guestbook",
   "version": "1.0.0",
   "private": true,
   "description": "A Node/Express guestbook that stores entries in a moonvers managed PostgreSQL database.",

@@ -1,4 +1,4 @@
-// The migration command named in moonbase.json. moonvers runs it once per
+// The migration command named in moonvers.json. moonvers runs it once per
 // deploy, inside the built app, before the new version goes live. It is safe
 // to run again: it only creates what is missing. On failure it prints the real
 // error to standard error and exits non-zero, so the deploy stops and says why.

@@ -11,8 +11,8 @@ const WINDOW_MS = 10 * 60 * 1000;
 const MAX_TRACKED = 10_000;
 
 function table() {
-  if (!globalThis.__moonbaseNotesHits) globalThis.__moonbaseNotesHits = new Map();
-  return globalThis.__moonbaseNotesHits;
+  if (!globalThis.__moonversNotesHits) globalThis.__moonversNotesHits = new Map();
+  return globalThis.__moonversNotesHits;
 }
 
 function sweep(hits, now) {

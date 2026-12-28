@@ -22,7 +22,7 @@ function createPool() {
   if (missing.length > 0) {
     const error = new Error(
       `Missing database settings: ${missing.join(", ")}. ` +
-        "On moonvers these are set for you when moonbase.json declares a database. " +
+        "On moonvers these are set for you when moonvers.json declares a database. " +
         "To run locally, see the README (\"Run it locally\").",
     );
     error.code = "DATABASE_SETTINGS_MISSING";
@@ -49,8 +49,8 @@ function createPool() {
 // `next build`) and kept on globalThis so a reload in `next dev` does not open
 // a new pool each time.
 function getPool() {
-  if (!globalThis.__moonbaseNotesPool) globalThis.__moonbaseNotesPool = createPool();
-  return globalThis.__moonbaseNotesPool;
+  if (!globalThis.__moonversNotesPool) globalThis.__moonversNotesPool = createPool();
+  return globalThis.__moonversNotesPool;
 }
 
 module.exports = { createPool, getPool, missingSettings };

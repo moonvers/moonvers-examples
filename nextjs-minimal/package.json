@@ -1,5 +1,5 @@
 {
-  "name": "moonbase-example-nextjs-minimal",
+  "name": "moonvers-example-nextjs-minimal",
   "version": "1.0.0",
   "private": true,
   "description": "A small Next.js app that saves notes in a moonvers managed PostgreSQL database.",

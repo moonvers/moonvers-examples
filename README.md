@@ -33,7 +33,7 @@ This repository holds three small apps that deploy to moonvers as they are. Each
 Paste the prompt from the example's own README. For instance, for the guestbook with its database:
 
 ```text
-Deploy the express-guestbook folder to moonvers with the managed PostgreSQL database its moonbase.json asks for, and give me the live link.
+Deploy the express-guestbook folder to moonvers with the managed PostgreSQL database its moonvers.json asks for, and give me the live link.
 ```
 
 Depending on its settings, your assistant may ask you to confirm before it deploys. When the deploy finishes you get a live HTTPS address.
@@ -66,7 +66,7 @@ A rollback puts an earlier version's code back live. It does not undo rows alrea
 
 - An app must listen on the `PORT` environment variable. Every example here does.
 - The container's own disk does not keep data between deploys. Every example here keeps its data in a database for that reason.
-- A managed PostgreSQL database is optional and included on every plan, Free included: up to one per project, inside the plan's storage. A project asks for one with a `moonbase.json` file, as every example here does.
+- A managed PostgreSQL database is optional and included on every plan, Free included: up to one per project, inside the plan's storage. A project asks for one with a `moonvers.json` file, as every example here does.
 - Plans and limits: [Pricing](https://moonvers.com/pricing?utm_source=github&utm_medium=moonvers-examples&utm_campaign=gh-launch).
 
 ## License

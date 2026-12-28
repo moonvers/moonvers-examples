@@ -5,7 +5,7 @@ A small Next.js app (App Router) where visitors write short notes. Each note is 
 
 ```text
 nextjs-minimal/
-  moonbase.json        asks moonvers for a database and names the migration command
+  moonvers.json        asks moonvers for a database and names the migration command
   migrate.js           creates the notes table (safe to run again)
   db.js                the connection pool, with the TLS settings moonvers requires
   rate-limit.js        a small per-address limit on saving notes
@@ -19,7 +19,7 @@ nextjs-minimal/
 
 ## The database
 
-A managed PostgreSQL database is optional on moonvers and included on every plan, Free included: up to one per project, inside the plan's storage. This example asks for one with `moonbase.json`, the same file the [guestbook](../express-guestbook/) uses:
+A managed PostgreSQL database is optional on moonvers and included on every plan, Free included: up to one per project, inside the plan's storage. This example asks for one with `moonvers.json`, the same file the [guestbook](../express-guestbook/) uses:
 
 ```json
 {
@@ -44,7 +44,7 @@ Two things in `package.json` matter for hosting:
 With the moonvers connector connected (see the [repository README](../README.md#before-you-start)), open this repository in your agent and paste:
 
 ```text
-Deploy the nextjs-minimal folder to moonvers with the managed PostgreSQL database its moonbase.json asks for, and give me the live link.
+Deploy the nextjs-minimal folder to moonvers with the managed PostgreSQL database its moonvers.json asks for, and give me the live link.
 ```
 
 If moonvers cannot create the database, the deploy result says so. The page then says it has no database settings, and `/readyz` answers `503`.

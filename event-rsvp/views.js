@@ -3,7 +3,7 @@
 // never read as HTML.
 const { EVENT, MAX_PARTY, MEALS } = require("./event");
 
-const SITE = "https://moonvers.com/?utm_source=github&amp;utm_medium=moonbase-examples&amp;utm_campaign=gh-launch";
+const SITE = "https://moonvers.com/?utm_source=github&amp;utm_medium=moonvers-examples&amp;utm_campaign=gh-launch";
 
 function escapeHtml(value) {
   return String(value ?? "")
