@@ -8,7 +8,7 @@ Use this fictional picnic to check whether changing an event time preserves exis
 2. Ask “Deploy only the event-rsvp folder as a new Moonvers project with the database declared in moonvers.json. Send me the HTTPS link.” Open it, check that the picnic starts at noon and RSVP for one guest with a vegan meal. Use `sample@example.com`.
 3. Ask “In event.js change the hours to 13:00 to 17:00. Update this same Moonvers project, keeping the database. Return the original URL.” Refresh that URL. Verify the new hours and, if you have owner access, confirm one guest and one vegan meal.
 
-**Local test result · 2026-12-28.** We ran [the sample at 25752541](https://github.com/moonvers/moonvers-examples/tree/25752541/event-rsvp) with a temporary PGlite database and a loopback-only server. We replaced the hosted database connection for this test, ran both migrations and submitted one fictional RSVP. The form returned HTTP 200. After restarting the app at the same local address, the page showed 13:00–17:00 instead of 12:00–16:00. A database query still returned one guest and one vegan meal. This test did not exercise cloud deployment.
+**Local test result · 2026-12-28.** We ran [the sample at 25752541](https://github.com/moonvers/moonvers-examples/tree/25752541/event-rsvp) with a temporary PGlite database and a loopback-only server. We replaced the hosted database connection for this test, ran both migrations and submitted one fictional RSVP. The form returned HTTP 200. After restarting the app at the same local address, the page showed 13:00–17:00 instead of 12:00–16:00. A database query still returned one guest and one vegan meal. An independent run with PostgreSQL 16 over TLS reproduced the result. Neither test exercised cloud deployment.
 
 Prefer to build the app yourself? The following prompts explain how the example was designed.
 
@@ -154,6 +154,10 @@ npm start
 ```
 
 Then open `http://localhost:3000`, and `http://localhost:3000/owner` for the owner view. Keep real connection strings and keys out of the repository.
+
+### Repeat the update test locally
+
+Use an empty disposable database and the local setup above. PGlite is not a project dependency. Open the local page and check the noon start. Submit one fictional guest with the vegan meal. In the owner view, check for one guest and one vegan meal. Stop the app, keep the database, and change the `time` field in `event.js` to `"13:00 to 17:00"`. Restart with `npm start` on the same port. Refresh the original page and check the new hours. Reopen the owner view and confirm that both counts remain one.
 
 ## How it behaves
 
