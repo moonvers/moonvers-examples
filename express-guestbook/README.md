@@ -2,7 +2,6 @@
 
 A Node/Express app where visitors leave a name and a message. Entries are saved in a moonvers managed PostgreSQL database.
 
-Live demo: <https://gh-example-express-guestbook.moonbase.host>
 
 ```text
 express-guestbook/
@@ -123,4 +122,4 @@ Then open `http://localhost:3000`. Keep real connection strings out of the repos
 - Queries bind their values as parameters, and the page writes entries as text, never as HTML.
 - This is a demo: apart from that posting limit it has no sign-in, no spam filter and no moderation. Add those before you use it for real visitors.
 
-More: [Getting Started](https://moonvers.com/help/getting-started?utm_source=github&utm_medium=moonbase-examples&utm_campaign=gh-launch) and [Environment Variables](https://moonvers.com/docs/environment-variables?utm_source=github&utm_medium=moonbase-examples&utm_campaign=gh-launch).
+More: [Getting Started](https://moonvers.com/help/getting-started?utm_source=github&utm_medium=moonvers-examples&utm_campaign=gh-launch) and [Environment Variables](https://moonvers.com/docs/environment-variables?utm_source=github&utm_medium=moonvers-examples&utm_campaign=gh-launch).

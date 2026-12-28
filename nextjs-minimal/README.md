@@ -2,7 +2,6 @@
 
 A small Next.js app (App Router) where visitors write short notes. Each note is saved in a moonvers managed PostgreSQL database, and the page reads the newest notes from it on every request. moonvers detects Next.js, installs the dependencies, builds the app, runs the migration and starts it.
 
-Live demo: <https://gh-example-nextjs-minimal.moonbase.host>
 
 ```text
 nextjs-minimal/
@@ -96,4 +95,4 @@ Then open `http://localhost:3000`. Without the database settings the app still b
 - Values in `NEXT_PUBLIC_*` variables reach the browser. Never put a secret in one.
 - On the free plan a server app sleeps after a while with no visitors and wakes on the next request, so the first load after a quiet period is slower.
 
-More: [Getting Started](https://moonvers.com/help/getting-started?utm_source=github&utm_medium=moonbase-examples&utm_campaign=gh-launch), [Environment Variables](https://moonvers.com/docs/environment-variables?utm_source=github&utm_medium=moonbase-examples&utm_campaign=gh-launch) and [Sleep & Wake](https://moonvers.com/docs/sleeping-sites?utm_source=github&utm_medium=moonbase-examples&utm_campaign=gh-launch).
+More: [Getting Started](https://moonvers.com/help/getting-started?utm_source=github&utm_medium=moonvers-examples&utm_campaign=gh-launch), [Environment Variables](https://moonvers.com/docs/environment-variables?utm_source=github&utm_medium=moonvers-examples&utm_campaign=gh-launch) and [Sleep & Wake](https://moonvers.com/docs/sleeping-sites?utm_source=github&utm_medium=moonvers-examples&utm_campaign=gh-launch).

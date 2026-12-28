@@ -1,6 +1,6 @@
 # Event page with RSVPs and a managed database
 
-An event page for the Riverbend Summer Picnic where guests RSVP. Their RSVPs are saved in a moonvers managed PostgreSQL database. This is the app from the quick start on the [moonvers GitHub page](https://github.com/Moonbasecloud), followed from the first prompt to the live result. Riverbend and its picnic are made up; change `event.js` to make it your own event.
+An event page for the Riverbend Summer Picnic where guests RSVP. Their RSVPs are saved in a moonvers managed PostgreSQL database. This is the app from the quick start on the [moonvers GitHub page](https://github.com/moonvers), followed from the first prompt to the live result. Riverbend and its picnic are made up; change `event.js` to make it your own event.
 
 
 ## 1. The first prompt
@@ -74,7 +74,7 @@ On each deploy moonvers runs the `migrate` command inside the built app before t
 
 ### By hand
 
-ZIP the `event-rsvp` folder (leave out `node_modules`) and upload it as a new project with the **+ New mission** button in moonvers. See [Getting Started](https://moonvers.com/help/getting-started?utm_source=github&utm_medium=moonbase-examples&utm_campaign=gh-launch).
+ZIP the `event-rsvp` folder (leave out `node_modules`) and upload it as a new project with the **+ New mission** button in moonvers. See [Getting Started](https://moonvers.com/help/getting-started?utm_source=github&utm_medium=moonvers-examples&utm_campaign=gh-launch).
 
 ### The owner key
 
@@ -84,7 +84,7 @@ The owner view is protected by the `OWNER_KEY` environment variable. Its value i
 |---|---|
 | `OWNER_KEY` | The key that opens `/owner`. At least 12 characters; use a long random value. Until it is set, `/owner` says the owner view is off. |
 
-Set it on the project's **Environment Variables** page in moonvers and type the value there, not in the chat. A change takes effect with the next deploy, so use **Save and redeploy**. See [Environment Variables](https://moonvers.com/docs/environment-variables?utm_source=github&utm_medium=moonbase-examples&utm_campaign=gh-launch).
+Set it on the project's **Environment Variables** page in moonvers and type the value there, not in the chat. A change takes effect with the next deploy, so use **Save and redeploy**. See [Environment Variables](https://moonvers.com/docs/environment-variables?utm_source=github&utm_medium=moonvers-examples&utm_campaign=gh-launch).
 
 To open the owner view, go to `/owner` on your live address and enter the key. The key travels in the form, never in the address. Each visitor address gets 10 tries per 10 minutes.
 
@@ -151,4 +151,4 @@ Then open `http://localhost:3000`, and `http://localhost:3000/owner` for the own
 - The owner view is not cached and asks search engines not to index it. Anyone with the owner key sees the guest list, emails included, so share the key only with people who should.
 - No email is sent to guests. This is a demo: it has no sign-in for guests, no spam filter and no way for a guest to cancel other than asking the owner.
 
-More: [Getting Started](https://moonvers.com/help/getting-started?utm_source=github&utm_medium=moonbase-examples&utm_campaign=gh-launch) and [Environment Variables](https://moonvers.com/docs/environment-variables?utm_source=github&utm_medium=moonbase-examples&utm_campaign=gh-launch).
+More: [Getting Started](https://moonvers.com/help/getting-started?utm_source=github&utm_medium=moonvers-examples&utm_campaign=gh-launch) and [Environment Variables](https://moonvers.com/docs/environment-variables?utm_source=github&utm_medium=moonvers-examples&utm_campaign=gh-launch).
